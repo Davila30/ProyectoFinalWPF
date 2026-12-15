@@ -1,25 +1,29 @@
-﻿using System.Text;
+﻿using System.Data.SQLite;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
 
 namespace ProyectoFinalUD2
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
-            DB.Inicializacion();
+
+            try
+            {
+                Db.Inicializar();
+            }
+            catch (SQLiteException ex)
+            {
+                MessageBox.Show($"No se pudo inicializar la base de datos: {ex.Message}",
+                    "Error de base de datos", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void AbrirGestionCartas_Click(object sender, RoutedEventArgs e)
+        {
+            GestionCartas ventana = new GestionCartas { Owner = this };
+            ventana.ShowDialog();
         }
     }
 }
