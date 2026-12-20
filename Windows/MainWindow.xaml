@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ProyectoFinalUD2"
         mc:Ignorable="d"
-        Title="ProyectoFinalUD2" Height="450" Width="800" Background="#0B0D4D" Foreground="Beige">
+        Title="ProyectoFinalUD2" Height="450" Width="800" Background="#A5B4F2" Foreground="Black">
     <Grid>
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
             <TextBlock Text="Gestor de colección Riftbound" FontSize="28" FontWeight="Bold"
