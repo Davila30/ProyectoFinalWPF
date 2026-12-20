@@ -23,17 +23,28 @@ namespace ProyectoFinalUD2
         {
             using (SQLiteConnection con = Abrir())
             {
-                string tabla = @"
+                string tablaSets = @"
+                CREATE TABLE IF NOT EXISTS Sets (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    Nombre TEXT NOT NULL,
+                    Codigo TEXT NOT NULL,
+                    FechaLanzamiento TEXT NOT NULL DEFAULT ''
+                );";
+
+                string tablaCartas = @"
                 CREATE TABLE IF NOT EXISTS Cartas (
                     Id INTEGER PRIMARY KEY AUTOINCREMENT,
                     Nombre TEXT NOT NULL,
-                    SetCodigo TEXT NOT NULL,
+                    SetId INTEGER NOT NULL REFERENCES Sets(Id) ON DELETE CASCADE,
                     Coste INTEGER NOT NULL,
                     Rareza TEXT NOT NULL,
                     Acabado TEXT NOT NULL,
-                    Copias INTEGER NOT NULL
+                    Copias INTEGER NOT NULL,
+                    Precio REAL NOT NULL DEFAULT 0
                 );";
-                new SQLiteCommand(tabla, con).ExecuteNonQuery();
+
+                new SQLiteCommand(tablaSets, con).ExecuteNonQuery();
+                new SQLiteCommand(tablaCartas, con).ExecuteNonQuery();
             }
         }
 

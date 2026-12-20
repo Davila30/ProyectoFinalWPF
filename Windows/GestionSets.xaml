@@ -1,0 +1,60 @@
+﻿<Window x:Class="ProyectoFinalUD2.GestionSets"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión de sets" Height="480" Width="720"
+        MinHeight="420" MinWidth="620" FontSize="14"
+        WindowStartupLocation="CenterOwner" Background="#0B0D4D">
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="260" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Listado de sets -->
+        <Border Grid.Column="0" Background="#9C691A" CornerRadius="6" Padding="8">
+            <StackPanel>
+                <TextBlock Text="Sets" FontSize="20" FontWeight="Bold" Margin="0,0,0,8" />
+                <ListBox  x:Name="lbSets" Height="330" DisplayMemberPath="Nombre" SelectedValuePath="Id"
+                         SelectionChanged="Set_SelectionChanged"
+                         ToolTip="Selecciona un set para editarlo" />
+            </StackPanel>
+        </Border>
+
+        <!-- Panel de edición -->
+        <Border Grid.Column="1" Background="#9C691A" CornerRadius="6" Padding="12" Margin="12,0,0,0">
+            <StackPanel>
+                <TextBlock Text="Datos del set" FontSize="20" FontWeight="Bold" Margin="0,0,0,10" />
+
+                <Label Content="_Nombre:" Target="{Binding ElementName=txtNombre}" FontWeight="Bold" />
+                <TextBox x:Name="txtNombre" Margin="3" ToolTip="Nombre del set, por ejemplo Origins" />
+
+                <Label Content="_Código:" Target="{Binding ElementName=txtCodigo}" FontWeight="Bold" />
+                <TextBox x:Name="txtCodigo" Margin="3" ToolTip="Código corto del set, por ejemplo OGN" TextChanged="txtCodigo_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+                    <Button x:Name="btnGuardar" Background="Green" Foreground="White" Padding="10,6" Margin="3"
+                            Click="Guardar_Click" ToolTip="Añade un set nuevo o guarda los cambios del seleccionado">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE74E;" FontFamily="Segoe MDL2 Assets" Margin="0,0,8,0" />
+                            <TextBlock Text="Añadir / Modificar" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="btnEliminar" Background="Red" Foreground="White" Padding="10,6" Margin="3"
+                            IsEnabled="False" Click="Eliminar_Click"
+                            ToolTip="Elimina el set seleccionado y todas sus cartas">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE74D;" FontFamily="Segoe MDL2 Assets" Margin="0,0,8,0" />
+                            <TextBlock Text="Eliminar" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="btnLimpiar" Background="Blue" Foreground="White" Padding="10,6" Margin="3"
+                            Click="Limpiar_Click" ToolTip="Vacía el formulario">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE711;" FontFamily="Segoe MDL2 Assets" Margin="0,0,8,0" />
+                            <TextBlock Text="Limpiar" />
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

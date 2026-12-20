@@ -20,6 +20,12 @@ namespace ProyectoFinalUD2
             }
         }
 
+        private void AbrirGestionSets_Click(object sender, RoutedEventArgs e)
+        {
+            GestionSets ventana = new GestionSets { Owner = this };
+            ventana.ShowDialog();
+        }
+
         private void AbrirGestionCartas_Click(object sender, RoutedEventArgs e)
         {
             GestionCartas ventana = new GestionCartas { Owner = this };

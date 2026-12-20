@@ -1,0 +1,23 @@
+﻿<Window x:Class="ProyectoFinalUD2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProyectoFinalUD2"
+        mc:Ignorable="d"
+        Title="ProyectoFinalUD2" Height="450" Width="800" Background="#0B0D4D" Foreground="Beige">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Gestor de colección Riftbound" FontSize="28" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,18" />
+            <Button Content="Gestionar sets" Width="220" Height="44" Margin="5"
+                    Background="#B87918" Foreground="Black"
+                    ToolTip="Crear, editar o eliminar sets"
+                    Click="AbrirGestionSets_Click" />
+            <Button Content="Gestionar cartas" Width="220" Height="44" Margin="5"
+                    Background="#B87918" Foreground="Black"
+                    ToolTip="Ver y gestionar las cartas de cada set"
+                    Click="AbrirGestionCartas_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
