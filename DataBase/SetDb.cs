@@ -21,6 +21,7 @@ namespace ProyectoFinalUD2
                 new SQLiteParameter("@Id", set.Id));
         }
 
+        // Al borrar un set, sus cartas se eliminan por ON DELETE CASCADE.
         public static void Eliminar(int id)
         {
             Db.Ejecutar("DELETE FROM Sets WHERE Id = @Id", new SQLiteParameter("@Id", id));

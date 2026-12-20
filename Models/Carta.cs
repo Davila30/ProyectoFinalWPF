@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace ProyectoFinalUD2
+﻿namespace ProyectoFinalUD2
 {
     public class Carta
     {

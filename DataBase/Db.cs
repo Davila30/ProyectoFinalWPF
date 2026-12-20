@@ -1,5 +1,4 @@
-﻿using System;
-using System.Data;
+﻿using System.Data;
 using System.Data.SQLite;
 
 namespace ProyectoFinalUD2
@@ -27,8 +26,7 @@ namespace ProyectoFinalUD2
                 CREATE TABLE IF NOT EXISTS Sets (
                     Id INTEGER PRIMARY KEY AUTOINCREMENT,
                     Nombre TEXT NOT NULL,
-                    Codigo TEXT NOT NULL,
-                    FechaLanzamiento TEXT NOT NULL DEFAULT ''
+                    Codigo TEXT NOT NULL
                 );";
 
                 string tablaCartas = @"

@@ -1,6 +1,4 @@
-﻿using System;
-using System.Data.SQLite;
-using System.Globalization;
+﻿using System.Data.SQLite;
 using System.Windows;
 using System.Windows.Controls;
 
@@ -42,6 +40,7 @@ namespace ProyectoFinalUD2
             btnEliminar.IsEnabled = true;
         }
 
+        // Actualiza el set seleccionado o inserta uno nuevo si no hay selección.
         private void Guardar_Click(object sender, RoutedEventArgs e)
         {
             string nombre = txtNombre.Text.Trim();
@@ -51,8 +50,7 @@ namespace ProyectoFinalUD2
             {
                 Aviso("El nombre y el código del set son obligatorios.");
                 return;
-            };
-            
+            }
 
             Set set = new Set { Nombre = nombre, Codigo = codigo };
 
@@ -129,11 +127,6 @@ namespace ProyectoFinalUD2
         private static void Aviso(string mensaje)
         {
             MessageBox.Show(mensaje, "Validación", MessageBoxButton.OK, MessageBoxImage.Warning);
-        }
-
-        private void txtCodigo_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
         }
     }
 }
