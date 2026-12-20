@@ -13,7 +13,6 @@
     - 3.2. Operaciones CRUD
     - 3.3. Filtros y búsqueda
 4. Justificación Estética y Diseño UI
-5. Notas de Instalación y Ejecución
 
 ---
 
