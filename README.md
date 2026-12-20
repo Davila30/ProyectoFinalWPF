@@ -9,9 +9,6 @@
 1. Elección de Temática
 2. Estructura de la Base de Datos
 3. Funcionalidades y Capturas de Pantalla
-    - 3.1. Listados sincronizados (1:N)
-    - 3.2. Operaciones CRUD
-    - 3.3. Filtros y búsqueda
 4. Justificación Estética y Diseño UI
 5. Notas de Instalación y Ejecución
 
@@ -29,7 +26,7 @@ Esta temática encaja de forma natural con una arquitectura relacional **1:N**:
 ---
 
 ## 2. Estructura de la Base de Datos
-
+La base de datos SQLite (`riftbound.db`) tiene dos tablas relacionadas mediante una relación **1:N**: un set puede tener muchas cartas, pero cada carta pertenece a un único set.
 > 
 > 
 > 
@@ -38,8 +35,6 @@ Esta temática encaja de forma natural con una arquitectura relacional **1:N**:
 > 
 
 ## 3. Funcionalidades y Capturas de Pantalla
-
-*(Aquí iran las 5 capturas obligatorias: listado principal, secundario, panel de edición, filtro y operaciones CRUD)*
 
 > 
 > 
@@ -95,7 +90,7 @@ Esta temática encaja de forma natural con una arquitectura relacional **1:N**:
 #### Paleta de colores
 
 - **Fondo de la ventana principal:** azul lavanda suave (``#A5B4F2``), para que el fondo no compita con el contenido.
-- Paneles de edición: azul eléctrico (``#0B0D4D``) y naranja (``#B87918``) para el fondo de la ventana y los propios paneles.
+- Paneles de edición: azul marino (``#0B0D4D``) y marrón (``#B87918``) para el fondo de la ventana y los propios paneles.
 
 > 
 > 
