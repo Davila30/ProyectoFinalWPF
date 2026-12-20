@@ -13,6 +13,7 @@
     - 3.2. Operaciones CRUD
     - 3.3. Filtros y búsqueda
 4. Justificación Estética y Diseño UI
+5. Notas de Instalación y Ejecución
 
 ---
 
@@ -120,3 +121,31 @@ Esta temática encaja de forma natural con una arquitectura relacional **1:N**:
 
 > > 
 - Todos los controles de entrada y botones muestran un tooltip con una ayuda breve, por ejemplo: "Elimina el set seleccionado y todas sus cartas".
+- #### Iconos (Segoe MDL2 Assets)
+
+- `&#xE74E;` (guardar) en el botón *Añadir / Modificar*.
+- `&#xE74D;` (papelera) en el botón *Eliminar*.
+- `&#xE711;` (cruz) en el botón *Limpiar*.
+
+
+## 5. Notas de Instalación y Ejecución
+
+**Requisitos**
+- Windows 10 u 11.
+- Visual Studio 2022 o posterior, con la carga de trabajo *Desarrollo de escritorio .NET*, o bien el SDK de .NET 10 para Windows.
+
+**Abrir la solución**
+1. Descarga o clona el repositorio.
+2. Abre `ProyectoFinalUD2.sln` (o `ProyectoFinalUD2.slnx`) con Visual Studio.
+3. Visual Studio descarga automáticamente el paquete NuGet `System.Data.SQLite.Core`. No hace falta instalar nada más.
+4. Compila con *Compilación → Compilar solución* (Ctrl + Mayús + B).
+
+**Base de datos**
+- El archivo `riftbound.db` está en la carpeta del proyecto, junto al `.csproj`, con datos de ejemplo.
+- Está configurado con *Copiar en el directorio de salida: Copiar si es más reciente*, así que al compilar se copia a `bin\Debug\net10.0-windows\`, que es donde lo lee la aplicación.
+- Si borras la base de datos de `bin`, al ejecutar se creará una nueva y vacía. Para recuperar los datos de ejemplo, vuelve a compilar.
+
+**Ejecución**
+1. Pulsa F5 (o el botón de *Iniciar*).
+2. En la ventana principal, pulsa **Gestionar sets** para crear o editar sets.
+3. Pulsa **Gestionar cartas**, selecciona un set en el listado superior y gestiona sus cartas. Puedes filtrar por rareza en la lista desplegable de la derecha.
